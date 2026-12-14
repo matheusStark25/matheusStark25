@@ -6,6 +6,8 @@
 
 *I solve problems the way a business owner would — with strategic vision, accountability, and a drive for real impact.*
 
+🎯 **Open to Software Engineer and AI Engineer roles** · remote worldwide or relocation
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&height=44&lines=Software+Engineer+%28AI+%2F+Backend%29;I+build+AI+agents+you+can+trust+with+money;The+LLM+decides.+Deterministic+code+does+the+math.;1%2C400%2B+automated+tests+%C2%B7+public+code">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=0969DA&center=true&vCenter=true&width=640&height=44&lines=Software+Engineer+%28AI+%2F+Backend%29;I+build+AI+agents+you+can+trust+with+money;The+LLM+decides.+Deterministic+code+does+the+math.;1%2C400%2B+automated+tests+%C2%B7+public+code" alt="Software Engineer (AI / Backend). I build AI agents you can trust with money. The LLM decides; deterministic code does the math." />
