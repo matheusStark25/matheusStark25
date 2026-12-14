@@ -40,10 +40,10 @@ I'm in **Brazil (UTC-3)**, and my standard working day is **9:00–18:00 BRT**. 
 
 | Your team is in… | Shared working hours |
 |---|:---:|
-| 🇺🇸 US East (New York) | **7–8 h** |
-| 🇺🇸 US West (San Francisco) | 4–5 h |
-| 🇬🇧 UK and 🇵🇹 Portugal | 4–5 h |
-| 🇪🇺 Central Europe (Berlin, Paris) | 3–4 h |
+| US East (New York) | **7–8 h** |
+| US West (San Francisco) | 4–5 h |
+| UK and Portugal | 4–5 h |
+| Central Europe (Berlin, Paris) | 3–4 h |
 
 <sub>The range moves by one hour when the US and Europe switch to daylight saving time (Brazil doesn't). My hours are flexible to widen the overlap.</sub>
 
