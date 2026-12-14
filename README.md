@@ -7,8 +7,8 @@
 *I solve problems the way a business owner would — with strategic vision, accountability, and a drive for real impact.*
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&height=44&lines=Software+Engineer+%28AI+%2F+Backend%29;I+build+AI+agents+you+can+trust+with+money;The+LLM+decides.+Deterministic+code+does+the+math.;1%2C000%2B+automated+tests+%C2%B7+public+code">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=0969DA&center=true&vCenter=true&width=640&height=44&lines=Software+Engineer+%28AI+%2F+Backend%29;I+build+AI+agents+you+can+trust+with+money;The+LLM+decides.+Deterministic+code+does+the+math.;1%2C000%2B+automated+tests+%C2%B7+public+code" alt="Software Engineer (AI / Backend). I build AI agents you can trust with money. The LLM decides; deterministic code does the math." />
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=58A6FF&center=true&vCenter=true&width=640&height=44&lines=Software+Engineer+%28AI+%2F+Backend%29;I+build+AI+agents+you+can+trust+with+money;The+LLM+decides.+Deterministic+code+does+the+math.;1%2C400%2B+automated+tests+%C2%B7+public+code">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3200&pause=1400&color=0969DA&center=true&vCenter=true&width=640&height=44&lines=Software+Engineer+%28AI+%2F+Backend%29;I+build+AI+agents+you+can+trust+with+money;The+LLM+decides.+Deterministic+code+does+the+math.;1%2C400%2B+automated+tests+%C2%B7+public+code" alt="Software Engineer (AI / Backend). I build AI agents you can trust with money. The LLM decides; deterministic code does the math." />
 </picture>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-assismatheus-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/assismatheus)
@@ -26,11 +26,49 @@
 - 🔭 I'm a **Software Engineer (AI / Backend)**, building LLM agents that are safe to trust with money and personal data
 - 🧠 I approach every challenge with a **business-owner mindset** — I don't just write code, I solve the *right* problems
 - 🤖 Specialized in **AI agents, LLM tool calling, MCP servers, multi-agent architectures and RPA with a human in the loop**
-- 🌍 Based in **Ipuiúna, MG, Brazil (UTC-3)** — open to **remote opportunities worldwide** and **relocation**
+- 🌍 Based in **Minas Gerais, Brazil (UTC-3)** — open to **remote opportunities worldwide** and **relocation**
 - 🎓 B.S. in Information Systems at Anhanguera Educacional (2024–2027)
 - 📜 [AWS Academy Graduate – Generative AI Foundations](https://www.credly.com/badges/311d10f3-dbf3-4368-9633-f3136589656e) (2026)
-- 💬 Languages: **Portuguese** (Native) · **English** (Professional working proficiency)
-- ⚡ Fun fact: I came from logistics, and in 2026 I built, solo, a payroll AI where being **50 cents off counts as a bug**
+- 💬 Languages: **Portuguese** (native) · **English** (C1 reading and listening · B1 speaking, improving every day)
+- ⚡ Fun fact: I came from logistics. One of my first Python exercises calculated vacation pay with floats; in 2026 I built, solo, a payroll AI where being **50 cents off counts as a bug**
+
+---
+
+### 🕒 Time Zone
+
+I'm in **Brazil (UTC-3)**, and my standard working day is **9:00–18:00 BRT**. That means real-time overlap with your team:
+
+| Your team is in… | Shared working hours |
+|---|:---:|
+| 🇺🇸 US East (New York) | **7–8 h** |
+| 🇺🇸 US West (San Francisco) | 4–5 h |
+| 🇬🇧 UK and 🇵🇹 Portugal | 4–5 h |
+| 🇪🇺 Central Europe (Berlin, Paris) | 3–4 h |
+
+<sub>The range moves by one hour when the US and Europe switch to daylight saving time (Brazil doesn't). My hours are flexible to widen the overlap.</sub>
+
+---
+
+### 🗺️ My Journey
+
+*From logistics to AI engineering, one step at a time. My early projects are still public, so you can see the whole path.*
+
+| When | Step | What I did |
+|:---:|---|---|
+| 2015–2017 | 📦 Technical degree in Logistics · SENAC | Operations, deadlines and accountability: still how I work |
+| 2021–2022 | 🏫 IT Intern · Escola SENAI de Informática | First responsive web pages (HTML, CSS, JavaScript), algorithms and data analysis |
+| 2021–2024 | 🌱 [Early projects](https://github.com/matheusStark25/first-projects) | A calculator and a cash-flow app in JavaScript; cash flow and **vacation pay** in Python |
+| 2022–2023 | 👨‍🏫 Python Course Development Assistant · Rede Nowtech | Prepared beginner Python classes and reviewed students' projects for good practices and tests |
+| 2023–2025 | 🐍 Back-End Development Assistant (Python) · Senac Minas (remote) | Back-end features in Python and JavaScript, code reviews and tests |
+| 2024 | 🎓 B.S. in Information Systems · Anhanguera Educacional | Expected in July 2027 |
+| 2026 | 💼 Software Developer (AI & Backend) · 3L Group | Multi-agent AI for Brazilian payroll and accounting |
+| 2026 | 🚀 [Sovereign Accounting Agent](https://github.com/matheusStark25/sovereign-accounting-agent) | Built solo: tool calling over a decimal engine, RAG over 12 laws, MCP server, 1,400+ tests and CI |
+| Oct 2026 | 📜 AWS Academy Graduate – Generative AI Foundations | [Credly badge](https://www.credly.com/badges/311d10f3-dbf3-4368-9633-f3136589656e) |
+| Nov 2026 | ⚛️ [QURIOS Engine](https://github.com/matheusStark25/quirios-engine) | Classical–quantum infrastructure, tested on real IBM quantum processors |
+| Dec 2026 | 📈 [Freight-rate prediction](https://github.com/matheusStark25/freight-rate-prediction) | Machine learning with a data-quality audit and time-based backtests |
+| Dec 2026 | 🔌 Remote MCP connector for Claude and ChatGPT | Launch in progress |
+
+> From a vacation-pay exercise with floats to a payroll engine that matches **682 of 682 test cases to the cent**.
 
 ---
 
@@ -84,16 +122,18 @@
 
 ---
 
-### 🚀 Featured Project
+### 🚀 Featured Projects
 
 <div align="center">
 
 [![Sovereign Accounting Agent](https://img.shields.io/badge/★_Sovereign_Accounting_Agent-View_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/matheusStark25/sovereign-accounting-agent)
 
 [![CI](https://img.shields.io/github/actions/workflow/status/matheusStark25/sovereign-accounting-agent/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/matheusStark25/sovereign-accounting-agent/actions)
-![Tests](https://img.shields.io/badge/tests-1%2C000%2B-22C55E?style=flat-square&logo=pytest&logoColor=white)
+![Tests](https://img.shields.io/badge/tests-1%2C400%2B-22C55E?style=flat-square&logo=pytest&logoColor=white)
+![Payroll test cases matched to the cent](https://img.shields.io/badge/payroll_test_cases_to_the_cent-682%2F682-16A34A?style=flat-square)
 ![Document types](https://img.shields.io/badge/document_types-27-3B82F6?style=flat-square)
 ![LLM tools](https://img.shields.io/badge/LLM_tools-6-8B5CF6?style=flat-square)
+![MCP tools](https://img.shields.io/badge/MCP_tools-13-1C1C1C?style=flat-square&logo=modelcontextprotocol&logoColor=white)
 ![Amounts computed by the LLM](https://img.shields.io/badge/amounts_computed_by_the_LLM-0-F59E0B?style=flat-square)
 ![License](https://img.shields.io/badge/license-MIT-64748B?style=flat-square)
 
@@ -164,6 +204,14 @@ flowchart TD
 </p>
 </details>
 
+#### 🔭 More projects
+
+| Project | What it shows |
+|---|---|
+| ⚛️ **[QURIOS Engine](https://github.com/matheusStark25/quirios-engine)** · research | A layer between classical and quantum software that decides, with statistics, when quantum is worth it and signs a proof of each run. On two real IBM processors: **93% vs 69%** with quantum memory (McNemar p = 0.00002). 344 tests. |
+| 📈 **[Freight-rate prediction](https://github.com/matheusStark25/freight-rate-prediction)** · machine learning | Truckload freight-rate prediction with a data-quality audit, time-based backtests and gradient-boosted trees. |
+| 🌱 **[Early projects](https://github.com/matheusStark25/first-projects)** · where it started | JavaScript calculator and cash flow; Python cash flow and vacation pay. Kept as they were. |
+
 ---
 
 ### 📊 GitHub Stats
@@ -196,10 +244,11 @@ flowchart TD
 │                          audit trails: baked in, not bolted on. │
 │                                                                 │
 │  🧪 Resilience         → Circuit breakers, retry with backoff,  │
-│                          queues and 1,000+ tests in CI.         │
+│                          queues and 1,400+ tests in CI.         │
 │                                                                 │
-│  🌐 Global Ready       → English for work, remote-friendly      │
-│                          (UTC-3) and open to relocation.        │
+│  🌐 Global Ready       → Remote-ready (UTC-3), open to          │
+│                          relocation. English: C1 reading,       │
+│                          B1 speaking, improving every day.      │
 └─────────────────────────────────────────────────────────────────┘
 ```
 
@@ -212,6 +261,7 @@ flowchart TD
 <img src="https://img.shields.io/badge/Available_for-Remote_Work-22C55E?style=for-the-badge&logo=workplace&logoColor=white" />
 <img src="https://img.shields.io/badge/Open_to-Relocation-8B5CF6?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Available_for-Full_Time-3B82F6?style=for-the-badge&logo=briefer&logoColor=white" />
+<img src="https://img.shields.io/badge/Time_zone-UTC--3_%C2%B7_overlaps_US_%26_Europe-F59E0B?style=for-the-badge" />
 
 **Let's build something that matters.**
 
