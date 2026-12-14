@@ -21,7 +21,7 @@
 
 | 🧭 Level | 🚀 Built | 🌍 Time zone | 💬 English |
 |:---:|:---:|:---:|:---:|
-| 5 years in tech roles,<br>1 year building AI systems | Payroll AI, solo:<br>1,400+ tests, RAG, MCP | UTC-3 · 7–8 h overlap<br>with US East | C1 reading and listening<br>B1 speaking |
+| 5 years in tech roles,<br>1 year building AI systems | Payroll AI, solo:<br>1,400+ tests, RAG, MCP | UTC-3 · 6–8 h overlap<br>with US East | C1 reading and listening<br>B1 speaking |
 
 ---
 
@@ -154,16 +154,16 @@ flowchart TD
 
 ### 🕒 Time Zone
 
-I'm in **Brazil (UTC-3)**, and my standard working day is **9:00–18:00 BRT**. That means real-time overlap with your team:
+I'm in **Brazil (UTC-3)**. I usually work **8:00–17:00 BRT** and can shift to **9:00–18:00** to match US teams. That means real-time overlap with yours:
 
 | Your team is in… | Shared working hours |
 |---|:---:|
-| US East (New York) | **7–8 h** |
-| US West (San Francisco) | 4–5 h |
-| UK and Portugal | 4–5 h |
-| Central Europe (Berlin, Paris) | 3–4 h |
+| US East (New York) | **6–8 h** |
+| US West (San Francisco) | 3–5 h |
+| UK and Portugal | 4–6 h |
+| Central Europe (Berlin, Paris) | 3–5 h |
 
-<sub>The range moves by one hour when the US and Europe switch to daylight saving time (Brazil doesn't). My hours are flexible to widen the overlap.</sub>
+<sub>The ranges depend on the schedule and on the season: the US and Europe change clocks for daylight saving time, Brazil doesn't.</sub>
 
 ---
 
