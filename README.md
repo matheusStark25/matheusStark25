@@ -19,6 +19,10 @@
 
 </div>
 
+| 🧭 Level | 🚀 Built | 🌍 Time zone | 💬 English |
+|:---:|:---:|:---:|:---:|
+| 5 years in tech roles,<br>1 year building AI systems | Payroll AI, solo:<br>1,400+ tests, RAG, MCP | UTC-3 · 7–8 h overlap<br>with US East | C1 reading and listening<br>B1 speaking |
+
 ---
 
 ### 🧭 About Me
@@ -31,94 +35,6 @@
 - 📜 [AWS Academy Graduate – Generative AI Foundations](https://www.credly.com/badges/311d10f3-dbf3-4368-9633-f3136589656e) (2026)
 - 💬 Languages: **Portuguese** (native) · **English** (C1 reading and listening · B1 speaking, improving every day)
 - ⚡ Fun fact: I came from logistics. One of my first Python exercises calculated vacation pay with floats; in 2026 I built, solo, a payroll AI where being **50 cents off counts as a bug**
-
----
-
-### 🕒 Time Zone
-
-I'm in **Brazil (UTC-3)**, and my standard working day is **9:00–18:00 BRT**. That means real-time overlap with your team:
-
-| Your team is in… | Shared working hours |
-|---|:---:|
-| US East (New York) | **7–8 h** |
-| US West (San Francisco) | 4–5 h |
-| UK and Portugal | 4–5 h |
-| Central Europe (Berlin, Paris) | 3–4 h |
-
-<sub>The range moves by one hour when the US and Europe switch to daylight saving time (Brazil doesn't). My hours are flexible to widen the overlap.</sub>
-
----
-
-### 🗺️ My Journey
-
-*From logistics to AI engineering, one step at a time. My early projects are still public, so you can see the whole path.*
-
-| When | Step | What I did |
-|:---:|---|---|
-| 2015–2017 | 📦 Technical degree in Logistics · SENAC | Operations, deadlines and accountability: still how I work |
-| 2021–2022 | 🏫 IT Intern · Escola SENAI de Informática | First responsive web pages (HTML, CSS, JavaScript), algorithms and data analysis |
-| 2021–2024 | 🌱 [Early projects](https://github.com/matheusStark25/first-projects) | A calculator and a cash-flow app in JavaScript; cash flow and **vacation pay** in Python |
-| 2022–2023 | 👨‍🏫 Python Course Development Assistant · Rede Nowtech | Prepared beginner Python classes and reviewed students' projects for good practices and tests |
-| 2023–2025 | 🐍 Back-End Development Assistant (Python) · Senac Minas (remote) | Back-end features in Python and JavaScript, code reviews and tests |
-| 2024 | 🎓 B.S. in Information Systems · Anhanguera Educacional | Expected in July 2027 |
-| 2026 | 💼 Software Developer (AI & Backend) · 3L Group | Multi-agent AI for Brazilian payroll and accounting |
-| 2026 | 🚀 [Sovereign Accounting Agent](https://github.com/matheusStark25/sovereign-accounting-agent) | Built solo: tool calling over a decimal engine, RAG over 12 laws, MCP server, 1,400+ tests and CI |
-| Oct 2026 | 📜 AWS Academy Graduate – Generative AI Foundations | [Credly badge](https://www.credly.com/badges/311d10f3-dbf3-4368-9633-f3136589656e) |
-| Nov 2026 | ⚛️ [QURIOS Engine](https://github.com/matheusStark25/quirios-engine) | Classical–quantum infrastructure, tested on real IBM quantum processors |
-| Dec 2026 | 📈 [Freight-rate prediction](https://github.com/matheusStark25/freight-rate-prediction) | Machine learning with a data-quality audit and time-based backtests |
-| Dec 2026 | 🔌 Remote MCP connector for Claude and ChatGPT | Launch in progress |
-
-> From a vacation-pay exercise with floats to a payroll engine that matches **682 of 682 test cases to the cent**.
-
----
-
-### 🛠️ Tech Stack
-
-<div align="center">
-
-#### Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-
-#### AI & LLMs
-![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
-![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP_%28Model_Context_Protocol%29-1C1C1C?style=flat-square&logo=modelcontextprotocol&logoColor=white)
-
-#### Databases & Cache
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-#### DevOps & Observability
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GH Actions](https://img.shields.io/badge/GH_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-
-#### Security & Infrastructure
-![HashiCorp Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=flat-square&logo=vault&logoColor=white)
-![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-6B21A8?style=flat-square&logo=keepassxc&logoColor=white)
-![2FA (TOTP)](https://img.shields.io/badge/2FA_%28TOTP%29-16A34A?style=flat-square&logo=authy&logoColor=white)
-![mTLS](https://img.shields.io/badge/mTLS-0F766E?style=flat-square&logo=letsencrypt&logoColor=white)
-
-#### RPA & Automation
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-
-#### Tools & IDE
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9ED8?style=flat-square&logo=pytest&logoColor=white)
-
-</div>
 
 ---
 
@@ -211,6 +127,93 @@ flowchart TD
 | ⚛️ **[QURIOS Engine](https://github.com/matheusStark25/quirios-engine)** · research | A layer between classical and quantum software that decides, with statistics, when quantum is worth it and signs a proof of each run. On two real IBM processors: **93% vs 69%** with quantum memory (McNemar p = 0.00002). 344 tests. |
 | 📈 **[Freight-rate prediction](https://github.com/matheusStark25/freight-rate-prediction)** · machine learning | Truckload freight-rate prediction with a data-quality audit, time-based backtests and gradient-boosted trees. |
 | 🌱 **[Early projects](https://github.com/matheusStark25/first-projects)** · where it started | JavaScript calculator and cash flow; Python cash flow and vacation pay. Kept as they were. |
+
+---
+
+### 🗺️ My Journey
+
+*From logistics to AI engineering, one step at a time. My early projects are still public, so you can see the whole path.*
+
+| When | Step | What I did |
+|:---:|---|---|
+| 2015–2017 | 📦 Technical degree in Logistics · SENAC | Operations, deadlines and accountability: still how I work |
+| 2021–2022 | 🏫 IT Intern · Escola SENAI de Informática | First responsive web pages (HTML, CSS, JavaScript), algorithms and data analysis |
+| 2021–2024 | 🌱 [Early projects](https://github.com/matheusStark25/first-projects) | A calculator and a cash-flow app in JavaScript; cash flow and **vacation pay** in Python |
+| 2022–2023 | 👨‍🏫 Python Course Development Assistant · Rede Nowtech | Prepared beginner Python classes and reviewed students' projects for good practices and tests |
+| 2023–2025 | 🐍 Back-End Development Assistant (Python) · Senac Minas (remote) | Back-end features in Python and JavaScript, code reviews and tests |
+| 2024 | 🎓 B.S. in Information Systems · Anhanguera Educacional | Expected in July 2027 |
+| 2026 | 💼 Software Developer (AI & Backend) · 3L Group | Multi-agent AI for Brazilian payroll and accounting |
+| 2026 | 🚀 [Sovereign Accounting Agent](https://github.com/matheusStark25/sovereign-accounting-agent) | Built solo: tool calling over a decimal engine, RAG over 12 laws, MCP server, 1,400+ tests and CI |
+| Nov 2026 | ⚛️ [QURIOS Engine](https://github.com/matheusStark25/quirios-engine) | Classical–quantum infrastructure, tested on real IBM quantum processors |
+| Dec 2026 | 📈 [Freight-rate prediction](https://github.com/matheusStark25/freight-rate-prediction) | Machine learning with a data-quality audit and time-based backtests |
+| Dec 2026 | 🔌 Remote MCP connector for Claude and ChatGPT | Launch in progress |
+
+> From a vacation-pay exercise with floats to a payroll engine that matches **682 of 682 test cases to the cent**.
+
+---
+
+### 🕒 Time Zone
+
+I'm in **Brazil (UTC-3)**, and my standard working day is **9:00–18:00 BRT**. That means real-time overlap with your team:
+
+| Your team is in… | Shared working hours |
+|---|:---:|
+| US East (New York) | **7–8 h** |
+| US West (San Francisco) | 4–5 h |
+| UK and Portugal | 4–5 h |
+| Central Europe (Berlin, Paris) | 3–4 h |
+
+<sub>The range moves by one hour when the US and Europe switch to daylight saving time (Brazil doesn't). My hours are flexible to widen the overlap.</sub>
+
+---
+
+### 🛠️ Tech Stack
+
+<div align="center">
+
+#### Languages & Frameworks
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+
+#### AI & LLMs
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
+![DeepSeek](https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square)
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Whisper](https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP_%28Model_Context_Protocol%29-1C1C1C?style=flat-square&logo=modelcontextprotocol&logoColor=white)
+
+#### Databases & Cache
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+
+#### DevOps & Observability
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GH Actions](https://img.shields.io/badge/GH_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+
+#### Security & Infrastructure
+![HashiCorp Vault](https://img.shields.io/badge/HashiCorp_Vault-000000?style=flat-square&logo=vault&logoColor=white)
+![AES-256-GCM](https://img.shields.io/badge/AES--256--GCM-6B21A8?style=flat-square&logo=keepassxc&logoColor=white)
+![2FA (TOTP)](https://img.shields.io/badge/2FA_%28TOTP%29-16A34A?style=flat-square&logo=authy&logoColor=white)
+![mTLS](https://img.shields.io/badge/mTLS-0F766E?style=flat-square&logo=letsencrypt&logoColor=white)
+
+#### RPA & Automation
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+
+#### Tools & IDE
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9ED8?style=flat-square&logo=pytest&logoColor=white)
+
+</div>
 
 ---
 
